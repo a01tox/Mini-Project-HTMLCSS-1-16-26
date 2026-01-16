@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: 'Urbanist', sans-serif;
+}
+
+
+.title {
+  color: #AAB0BC;
+  margin-top: 90px;
+  text-align: center;
+}
+
+.semititle {
+  color: #343F52;
+  text-align: center;
+  font-weight: 400;
+}
+
+.Products {
+  text-align: left;
+}
+
+.Products img {
+  margin-top: 50px;
+  width: 100%;
+  border-radius: 6px;
+}
+
+.Products h3 {
+  color: #343F52;
+  margin: 15px 0 5px;
+  font-size: 16px;
+  font-weight: 550;
+
+}
+
+.tag {
+  font-size: 11px;
+  color: #9499A3;
+  text-transform: uppercase;
+}
+
+.Products {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.button {
+  display: block;
+  margin: 40px auto; 
+  background-color: #747ED1;
+  color: white;
+  font-size: 17px;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+
+}
+
+.buttondiv {
+    margin-top: 60px;
+}
